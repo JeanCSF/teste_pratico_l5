@@ -1,1 +1,4 @@
 .vscode
+# Dependencies
+/vendor/
+.env
